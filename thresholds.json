@@ -1,0 +1,10 @@
+{
+  "temperature": {
+    "min": 20.6,
+    "max": 30.2
+  },
+  "humidity": {
+    "min": 73.8,
+    "max": 97.6
+  }
+}

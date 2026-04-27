@@ -1,0 +1,21 @@
+# 环境监控系统依赖包
+# 使用 pip install -r requirements.txt 安装
+
+# python版本要求
+# python>=3.8
+
+# Web界面框架
+streamlit>=1.10.0
+plotly>=5.5.0
+
+# 数据处理
+pandas>=2.0.0
+numpy>=1.24.0
+
+# 可视化
+matplotlib>=3.7.0
+
+# 传感器驱动（仅在树莓派上需要）
+adafruit-circuitpython-dht>=4.0.0
+requests>=2.25.0
+Flask>=2.0.0
